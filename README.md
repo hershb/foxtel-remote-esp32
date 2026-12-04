@@ -14,6 +14,7 @@ Control a Foxtel box from Home Assistant by having an ESP32 **electronically pre
 ## Get started
 - 📥 **[Download everything (Foxtel_Remote.zip)](../../releases/latest/download/Foxtel_Remote.zip)**
 - 📖 **[Step-by-step guide (GUIDE.md)](GUIDE.md)**, also included as `GUIDE.pdf`
+- 💬 **[Discussion and questions on the Home Assistant Community forum](https://community.home-assistant.io/t/foxtel-control-from-ha-esp32-presses-the-buttons-on-a-16-replacement-remote-no-ir-blaster-alexa-works/1037876)**
 
 | Folder | What's in it |
 |---|---|

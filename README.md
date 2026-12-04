@@ -28,7 +28,7 @@ Control a Foxtel box from Home Assistant by having an ESP32 **electronically pre
 Written for the replacement remote sold on Amazon AU as **"FOXTEL TV Remote – AUTA0134"** (Amazon label X001C64Q5B). Other remotes may need re-mapping. The guide shows how.
 
 ## Built one?
-I'd love to know! ⭐ **Star this repo**, or post a photo in the Home Assistant Community thread.
+I'd love to know! ⭐ **Star this repo**, or post a photo in the [Home Assistant Community thread](https://community.home-assistant.io/t/foxtel-control-from-ha-esp32-presses-the-buttons-on-a-16-replacement-remote-no-ir-blaster-alexa-works/1037876).
 
 ---
 
